@@ -1,0 +1,394 @@
+/* Start of Header css */ 
+header{
+  display: flex;
+  display: -webkit-flex;
+  background: #2a2a2a;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  padding: 10px;
+  position: relative;
+}
+
+/* Start of  logo*/
+header #logo{
+/*  flex-grow: 1;*/
+}
+header #logo a{
+  display: block;
+}
+
+header #logo svg{
+  height: 95px;
+  width: 160px;
+}
+
+header #logo svg text{
+  fill: #fff;
+}
+/* End of Logo*/
+
+/* Start of Navigation*/
+#nav_icon_container{
+  position: absolute;
+  top: 50%;
+  right: 5px;
+  margin-top: -14px;
+  transition: all .3s ease-in-out;
+}
+#nav_icon_container a#nav_icon{
+  width: 50px;
+  display: block;
+  height: 28px;
+}
+#nav_icon_container a#nav_icon span{
+  background: #fff;
+  display: block;
+  padding: 2px 2px;
+  border-radius: 3px;
+}
+#nav_icon_container a#nav_icon span:not(span:last-child){
+  margin-bottom: 8px;
+}
+header nav#main_navigation{
+  background: rgb(21 23 38 / 83%);
+  width: 200px;
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  perspective: 600px;
+}
+header nav#main_navigation>ul>li>a svg{
+  display: none;
+}
+
+nav#main_navigation>ul{
+  margin: 0;
+  padding: 3px;
+  width: 200px;
+  position: absolute;
+  top: 15px;
+  right: 5px;
+  background-color: #333;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.7);
+  visibility: hidden; 
+  opacity: 0; 
+  -webkit-transform: rotateY(90deg); 
+  transform: rotateY(90deg); 
+  -webkit-transform-origin: right; 
+  transform-origin: right; 
+  -webkit-transition: all .4s ease-in-out;
+  transition: all .4s ease-in-out;
+}
+
+nav#main_navigation li{
+  list-style-type: none;
+}
+/*
+nav#main_navigation>ul>li:not(li:last-child){
+  margin-bottom: 5px;
+}
+*/
+nav#main_navigation>ul>li{
+  background: #555;
+  margin: 4px 5px;
+}
+
+nav#main_navigation>ul>li>a{
+  display: block;
+  padding: 5px;
+}
+
+nav#main_navigation ul li.has_submenu ul{
+  background: #444;
+/*  padding-left: 10px;*/
+  padding: 0;
+  margin: 0;
+}
+nav#main_navigation ul li.has_submenu ul li{
+  background: #555;
+  margin: 4px 5px;
+}
+nav#main_navigation ul li.has_submenu ul li a{
+  display: block;
+  padding: 3px
+}
+
+nav#main_navigation:hover ul{
+  visibility: visible;
+  opacity: 1;
+  -webkit-transform: rotateY(0deg);
+  transform: rotateY(0deg);
+}
+
+nav#main_navigation:hover #nav_icon_container #nav_icon #topbar{
+  -webkit-animation: navicon_rotate_clockwise .4s ease-in-out forwards;
+  animation: navicon_rotate_clockwise .4s ease-in-out forwards;
+}
+
+nav#main_navigation:hover #nav_icon_container #nav_icon #middlebar{
+
+  -webkit-animation: navicon_rotate_anticlockwise .4s ease-in-out forwards;
+  animation: navicon_rotate_anticlockwise .4s ease-in-out forwards;
+}
+nav#main_navigation:hover #nav_icon_container #nav_icon #bottombar{
+  display: none;
+}
+
+@-webkit-keyframes navicon_rotate_clockwise{
+  from{
+    -webkit-transform: translateY(0) rotate(0);
+    transform: translateY(0) rotate(0);
+  }
+  to{
+    -webkit-transform: translateY(8px) rotate(45deg);
+    transform: translateY(8px) rotate(45deg);
+  }
+}
+@keyframes navicon_rotate_clockwise{
+  from{
+    transform: translateY(0) rotate(0);
+  }
+  to{
+    transform: translateY(8px) rotate(45deg);
+  }
+}
+
+@-webkit-keyframes navicon_rotate_anticlockwise{
+  from{
+    -webkit-transform: translateY(0)rotate(0);
+    transform: translateY(0)rotate(0);
+  }
+  to{
+    -webkit-transform: translateY(-2px) rotate(-45deg);
+    transform: translateY(-2px) rotate(-45deg);
+  }
+}
+
+@keyframes navicon_rotate_anticlockwise{
+  from{
+    transform: translateY(0)rotate(0);
+  }
+  to{
+    transform: translateY(-2px) rotate(-45deg);
+  }
+}
+
+ul a:hover{
+  background: #222;
+  color: #fff;
+}
+
+
+/* End of Navigation*/
+/* End of Header css */ 
+
+
+/*Start of Home Book now and Signup cta and*/
+/* For mobile devices of size below 601*/
+@media all and (max-width: 600px){
+  
+  div#home_booknow_signup_cta a{
+    display: block;
+    text-align: center;
+  }
+  
+  div#home_booknow_signup_cta a+a{
+    margin-top: 5px;
+  }
+}
+
+/* For mobile devices of size >600px*/
+@media all and (min-width: 601px) and (max-width:767px){
+  div#home_booknow_signup_cta{
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-evenly;
+    justify-content: space-evenly;
+  }
+}
+/*End of Home Book now and Signup cta and*/
+
+/* Start of Home about us section*/
+div#home_about_us{
+  background: #f4f4f7;
+  margin-top: 10px;
+  padding-bottom: 10px;
+}
+
+div#home_about_us{
+  text-align: center;
+}
+
+div#home_about_us_content img{
+/*  display: none;*/
+}
+
+div#home_about_us_content div p{
+  text-align: justify;
+  padding-left: 8px;
+}
+
+div#home_about_us_content div a{
+  margin-top: 5px;
+}
+/* End of Home about us section*/
+
+/* Start of Home What we Offer*/
+#home_services{
+  background: #f4f4f7;
+  margin-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* For mobile devices of size below 601*/
+@media all and (max-width: 600px){
+  #home_services_content div{
+    text-align: center;
+  }
+}
+
+/* For mobile devices of size >600px*/
+@media all and (min-width: 601px) and (max-width:767px){
+  #home_services_content{
+    margin-top: 10px;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    -webkit-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+  #home_services_content div+div{
+    margin-left: 10px;
+  }
+}
+
+
+#home_services_content div {
+  position: relative;
+
+}
+#home_services_content div p{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: #fff;
+  font-weight: 700;
+  font-size: 30px;
+  text-decoration: underline;
+  text-shadow: 0 1px 2px rgba(0,0,0,.5);
+
+}
+
+#home_services_content div:first-child p{
+  margin-top: -18px; /* to center align text*/
+  margin-left: -49.065px; /* to center align text*/
+}
+#home_services_content div:nth-child(2) p{
+  margin-top: -18px; /* to center align text*/
+  margin-left: -67.24px; /* to center align text*/
+}
+#home_services_content div:last-child p{
+margin-top: -18px; /* to center align text*/
+  margin-left: -27.92px; /* to center align text*/
+}
+/*End of Home What we Offer*/ 
+
+
+/* Start of Blog*/
+main h1{
+  text-align: center;
+}
+#blog_cards{
+  display: grid;
+  grid-template-columns: auto;
+  grid-row-gap: 25px;
+  padding: 10px;
+}
+
+#blog_cards .card{
+  box-shadow: 1px 2px 4px rgba(0,0,0,0.5);
+}
+
+#blog_cards .card a{
+  color: #000;
+}
+#blog_cards .card a article h2{
+  text-decoration: underline;
+}
+#blog_cards .card a article p{
+  text-align: justify;
+}
+#blog_cards .card a article p,
+#blog_cards .card a article h2,
+#blog_cards .card a article span{
+  padding: 3px;
+}
+
+#blog_cards .card a article span:first-child{
+  color: #333;
+  font-size: .9em;
+}
+#blog_cards .card a article span:last-child{
+  color: #117;
+  font-size: .9em;
+}
+/* End of Blog*/
+
+
+
+
+
+
+
+
+/* new php capstone css*/
+/* Profile page*/
+.profile{
+  min-height: 500px;
+  padding: 20px;
+}
+.left-side{
+}
+.left-side img{
+  border-radius: 50%;
+  box-shadow: 0px 4px 4px rgba(0,0,0,.5);
+  display: block;
+  margin-left: 50px;
+}
+.left-side button{
+  margin-top: 20px;
+  margin-left: 10px;
+}
+
+.profile_cta{
+  padding: .6em .8em;
+  border: none;
+  border-radius: .5em;
+  font-size: 1.1em;
+  display: inline-block;
+  margin: 0 auto;
+  background: #01473c;
+  font-family: 'Nunito Sans', sans-serif;
+  box-shadow: 0px 2px 4px rgba(0 0 0 / 80%);
+  display: inline-block;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff;
+}
+.profile_cta:hover{
+  color: #01473c;
+  background: #ddd;
+  border: 1px solid #01473c;
+}
+
+.right-side{
+}
+.right-side ul li{
+  list-style-type: none;
+  margin-top: 15px;
+}
+
+/* End of: Profile page*/
